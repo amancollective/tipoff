@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tipoff: contact companies the week they need you</title>
+  <meta name="description" content="Tipoff watches your list of companies for new roles, funding, new leaders and tool changes, and gives you a short feed of who to contact this week, why, and the people to reach. Free, open source, and you host it.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#F7FAF9">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body>
+  <header class="top">
+    <img src="logo.svg" alt="Tipoff" width="140" height="57">
+    <nav><a href="app/">Try the demo</a><a href="https://github.com/amancollective/tipoff#install-it">Install</a><a href="https://github.com/amancollective/tipoff">GitHub</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Contact companies the week they need you. <em>Not the year after.</em></h1>
+      <p>For founders and agencies selling to one niche. Tipoff watches your list of companies for new roles, funding, new leaders and tool changes, and gives you a short feed of who to contact this week, why, and the people to reach.</p>
+      <p class="cta"><a class="btn primary" href="app/">Try the demo</a><a class="btn" href="https://github.com/amancollective/tipoff#install-it">Install it</a></p>
+      <img class="shot" src="example.png" alt="Tipoff's feed for a made-up agency selling to finance teams: 5 companies with a reason to talk. First is Quarry Analytics, which raised an $18M Series A, with Jon Sato, Head of Finance, and Amara Kole, COO. Next is Bellmont Health, which stopped using Chargebee.">
+    </section>
+    <section class="card">
+      <h2>What it does</h2>
+      <ul class="feats">
+        <li><b>Hiring</b>New roles on each company's Greenhouse, Lever or Ashby job board that match the words you choose, such as "accounts payable" or "controller".</li>
+        <li><b>Funding and new leaders</b>From the news feeds you add: a company on your list raising a round or naming a new VP.</li>
+        <li><b>Tool changes</b>A tool such as HubSpot, Stripe or Intercom appearing on, or going from, a company's website.</li>
+        <li><b>The people to reach</b>Found with your own Hunter key, ranked by the titles you want, and sent to your CRM with the reason, or downloaded as a CSV.</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2>It finds. You reach out.</h2>
+      <p>Tipoff doesn't send email or touch LinkedIn. Every signal links to where it came from, people on your do-not-contact list never show up, and outreach happens in your own tools, under the rules where you and they are.</p>
+<pre>docker run -d -p 8080:8080 -v tipoff-data:/data \
+  -e TIPOFF_PASSWORD='choose-a-long-password' \
+  tipoff</pre>
+    </section>
+    <section class="card">
+      <h2>Want help?</h2>
+      <p>Tipoff is made by Aman Dudeja. To get it set up for your niche, get in touch at <a href="https://amandudeja.com">amandudeja.com</a>.</p>
+    </section>
+  </main>
+  <footer class="foot">Tipoff is open source under the GNU AGPL, version 3. The demo's companies, people and news are made up. Greenhouse, Lever, Ashby and Hunter are trademarks of their owners; Tipoff isn't made by or connected with any of them.</footer>
+</body>
+</html>

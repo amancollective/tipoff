@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#FFFFFF">
+<title>Tipoff</title>
+<link rel="icon" href="../favicon.svg">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="demo-bar" id="demo-bar" hidden>Demo with a made-up watch list and pretend job boards, news and websites, all in this tab. Nothing here is real and nothing is sent. <a href="../">About Tipoff</a></div>
+<section id="login" class="login" hidden>
+  <img src="../logo.svg" alt="Tipoff" width="220" height="90">
+  <form id="login-form">
+    <label>Password <input type="password" id="login-password" autocomplete="current-password" required></label>
+    <button class="btn primary" type="submit">Sign in</button>
+    <p class="error" id="login-error" role="alert"></p>
+  </form>
+</section>
+<div id="shell" class="shell" hidden>
+  <nav class="side" aria-label="Main">
+    <a class="brand" href="#/"><img src="../logo.svg" alt="Tipoff" width="150" height="61"></a>
+    <a href="#/feed" data-nav="feed">This week <span class="count" id="n-feed" hidden></span></a>
+    <a href="#/companies" data-nav="companies">Companies</a>
+    <a href="#/signals" data-nav="signals">Signals</a>
+    <a href="#/settings" data-nav="settings">Settings</a>
+    <a href="#/logs" data-nav="logs">Logs</a>
+    <p class="care">Tipoff finds who to contact and why. You reach out in your own tools, and people on your do-not-contact list never show up.</p>
+  </nav>
+  <main id="main" tabindex="-1"></main>
+</div>
+<p class="toast" id="toast" role="status" hidden></p>
+<script src="../shared/engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
